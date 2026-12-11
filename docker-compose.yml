@@ -1,0 +1,42 @@
+# Tres "computadoras" en contenedores Docker: PC1 coordinador, PC2 y PC3 esclavos.
+# Los desfases y derivas iniciales se configuran con variables de entorno (ver correr_escenario.sh).
+name: berkeley
+
+x-pc: &pc
+  build: .
+  image: berkeley/pc
+  networks: [berkeleynet]
+
+services:
+  pc2:
+    <<: *pc
+    container_name: pc2
+    hostname: pc2
+    command: ["python3", "-u", "esclavo.py", "--nombre", "PC2", "--puerto", "9000",
+              "--desfase", "${PC2_DESFASE:-12.5}", "--deriva", "${PC2_DERIVA:-2000}",
+              "--modo-ajuste", "${MODO:-gradual}"]
+
+  pc3:
+    <<: *pc
+    container_name: pc3
+    hostname: pc3
+    command: ["python3", "-u", "esclavo.py", "--nombre", "PC3", "--puerto", "9000",
+              "--desfase", "${PC3_DESFASE:--8.3}", "--deriva", "${PC3_DERIVA:--1500}",
+              "--modo-ajuste", "${MODO:-gradual}"]
+
+  pc1:
+    <<: *pc
+    container_name: pc1
+    hostname: pc1
+    depends_on: [pc2, pc3]
+    volumes:
+      - ./pruebas:/app/pruebas
+    command: ["python3", "-u", "coordinador.py", "--nombre", "PC1",
+              "--esclavos", "pc2:9000", "pc3:9000",
+              "--rondas", "${RONDAS:-10}", "--periodo", "${PERIODO:-3}",
+              "--desfase", "${PC1_DESFASE:-0}", "--deriva", "${PC1_DERIVA:-300}",
+              "--umbral", "${UMBRAL:-60}", "--modo-ajuste", "${MODO:-gradual}",
+              "--csv", "pruebas/${ESCENARIO:-escenario}.csv"]
+
+networks:
+  berkeleynet:

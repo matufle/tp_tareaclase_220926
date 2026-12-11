@@ -1,0 +1,154 @@
+=== escenario1_normal ===
+[PC1 | reloj 22:47:27.419] coordinador: 3 computadoras, 10 rondas cada 3.0 s, umbral 60.0 s, ajuste gradual
+[PC1 | reloj 22:47:27.421] conectando con pc2:9000... OK
+[PC1 | reloj 22:47:27.422] conectando con pc3:9000... OK
+
+[PC1 | reloj 22:47:27.422] ================ RONDA 1 ================
+[PC1 | reloj 22:47:27.423] PC2            hora 22:47:39.923  RTT   0.55 ms  diferencia   +12.500 s
+[PC1 | reloj 22:47:27.423] PC3            hora 22:47:19.123  RTT   0.43 ms  diferencia    -8.300 s
+[PC1 | reloj 22:47:27.423] PC1            hora 22:47:27.423  (propio)     diferencia    +0.000 s
+[PC1 | reloj 22:47:27.423] promedio de 3 relojes: +1.400 s respecto del coordinador
+[PC1 | reloj 22:47:27.424]   -> PC2            corrección   -11.100 s
+[PC1 | reloj 22:47:27.424]   -> PC3            corrección    +9.700 s
+[PC1 | reloj 22:47:28.824]   -> PC1            corrección    +1.400 s (propia)
+
+[PC1 | reloj 22:47:31.826] ================ RONDA 2 ================
+[PC1 | reloj 22:47:31.827] PC2            hora 22:47:31.832  RTT   0.82 ms  diferencia    +0.005 s
+[PC1 | reloj 22:47:31.828] PC3            hora 22:47:31.822  RTT   0.66 ms  diferencia    -0.005 s
+[PC1 | reloj 22:47:31.828] PC1            hora 22:47:31.828  (propio)     diferencia    +0.000 s
+[PC1 | reloj 22:47:31.828] promedio de 3 relojes: -0.000 s respecto del coordinador
+[PC1 | reloj 22:47:31.829]   -> PC2            corrección    -0.005 s
+[PC1 | reloj 22:47:31.829]   -> PC3            corrección    +0.005 s
+[PC1 | reloj 22:47:31.829]   -> PC1            corrección    -0.000 s (propia)
+
+[PC1 | reloj 22:47:34.831] ================ RONDA 3 ================
+[PC1 | reloj 22:47:34.832] PC2            hora 22:47:34.837  RTT   0.73 ms  diferencia    +0.005 s
+[PC1 | reloj 22:47:34.832] PC3            hora 22:47:34.827  RTT   0.52 ms  diferencia    -0.005 s
+[PC1 | reloj 22:47:34.833] PC1            hora 22:47:34.833  (propio)     diferencia    +0.000 s
+[PC1 | reloj 22:47:34.833] promedio de 3 relojes: -0.000 s respecto del coordinador
+[PC1 | reloj 22:47:34.833]   -> PC2            corrección    -0.005 s
+[PC1 | reloj 22:47:34.834]   -> PC3            corrección    +0.005 s
+[PC1 | reloj 22:47:34.834]   -> PC1            corrección    -0.000 s (propia)
+
+[PC1 | reloj 22:47:37.835] ================ RONDA 4 ================
+[PC1 | reloj 22:47:37.836] PC2            hora 22:47:37.840  RTT   0.66 ms  diferencia    +0.005 s
+[PC1 | reloj 22:47:37.836] PC3            hora 22:47:37.831  RTT   0.48 ms  diferencia    -0.005 s
+[PC1 | reloj 22:47:37.836] PC1            hora 22:47:37.836  (propio)     diferencia    +0.000 s
+[PC1 | reloj 22:47:37.836] promedio de 3 relojes: -0.000 s respecto del coordinador
+[PC1 | reloj 22:47:37.837]   -> PC2            corrección    -0.005 s
+[PC1 | reloj 22:47:37.837]   -> PC3            corrección    +0.005 s
+[PC1 | reloj 22:47:37.837]   -> PC1            corrección    -0.000 s (propia)
+
+[PC1 | reloj 22:47:40.838] ================ RONDA 5 ================
+[PC1 | reloj 22:47:40.839] PC2            hora 22:47:40.844  RTT   0.54 ms  diferencia    +0.005 s
+[PC1 | reloj 22:47:40.839] PC3            hora 22:47:40.834  RTT   0.30 ms  diferencia    -0.005 s
+[PC1 | reloj 22:47:40.839] PC1            hora 22:47:40.839  (propio)     diferencia    +0.000 s
+[PC1 | reloj 22:47:40.839] promedio de 3 relojes: -0.000 s respecto del coordinador
+[PC1 | reloj 22:47:40.840]   -> PC2            corrección    -0.005 s
+[PC1 | reloj 22:47:40.840]   -> PC3            corrección    +0.005 s
+[PC1 | reloj 22:47:40.840]   -> PC1            corrección    -0.000 s (propia)
+
+[PC1 | reloj 22:47:43.841] ================ RONDA 6 ================
+[PC1 | reloj 22:47:43.841] PC2            hora 22:47:43.846  RTT   0.46 ms  diferencia    +0.005 s
+[PC1 | reloj 22:47:43.842] PC3            hora 22:47:43.836  RTT   0.45 ms  diferencia    -0.005 s
+[PC1 | reloj 22:47:43.842] PC1            hora 22:47:43.842  (propio)     diferencia    +0.000 s
+[PC1 | reloj 22:47:43.842] promedio de 3 relojes: -0.000 s respecto del coordinador
+[PC1 | reloj 22:47:43.842]   -> PC2            corrección    -0.005 s
+[PC1 | reloj 22:47:43.843]   -> PC3            corrección    +0.005 s
+[PC1 | reloj 22:47:43.843]   -> PC1            corrección    -0.000 s (propia)
+
+[PC1 | reloj 22:47:46.844] ================ RONDA 7 ================
+[PC1 | reloj 22:47:46.844] PC2            hora 22:47:46.849  RTT   0.44 ms  diferencia    +0.005 s
+[PC1 | reloj 22:47:46.845] PC3            hora 22:47:46.839  RTT   0.26 ms  diferencia    -0.005 s
+[PC1 | reloj 22:47:46.845] PC1            hora 22:47:46.845  (propio)     diferencia    +0.000 s
+[PC1 | reloj 22:47:46.845] promedio de 3 relojes: -0.000 s respecto del coordinador
+[PC1 | reloj 22:47:46.845]   -> PC2            corrección    -0.005 s
+[PC1 | reloj 22:47:46.845]   -> PC3            corrección    +0.005 s
+[PC1 | reloj 22:47:46.845]   -> PC1            corrección    -0.000 s (propia)
+
+[PC1 | reloj 22:47:49.846] ================ RONDA 8 ================
+[PC1 | reloj 22:47:49.847] PC2            hora 22:47:49.852  RTT   0.55 ms  diferencia    +0.005 s
+[PC1 | reloj 22:47:49.847] PC3            hora 22:47:49.842  RTT   0.33 ms  diferencia    -0.005 s
+[PC1 | reloj 22:47:49.847] PC1            hora 22:47:49.847  (propio)     diferencia    +0.000 s
+[PC1 | reloj 22:47:49.847] promedio de 3 relojes: -0.000 s respecto del coordinador
+[PC1 | reloj 22:47:49.848]   -> PC2            corrección    -0.005 s
+[PC1 | reloj 22:47:49.848]   -> PC3            corrección    +0.005 s
+[PC1 | reloj 22:47:49.848]   -> PC1            corrección    -0.000 s (propia)
+
+[PC1 | reloj 22:47:52.850] ================ RONDA 9 ================
+[PC1 | reloj 22:47:52.850] PC2            hora 22:47:52.855  RTT   0.37 ms  diferencia    +0.005 s
+[PC1 | reloj 22:47:52.851] PC3            hora 22:47:52.845  RTT   0.55 ms  diferencia    -0.006 s
+[PC1 | reloj 22:47:52.851] PC1            hora 22:47:52.851  (propio)     diferencia    +0.000 s
+[PC1 | reloj 22:47:52.851] promedio de 3 relojes: -0.000 s respecto del coordinador
+[PC1 | reloj 22:47:52.851]   -> PC2            corrección    -0.005 s
+[PC1 | reloj 22:47:52.852]   -> PC3            corrección    +0.005 s
+[PC1 | reloj 22:47:52.852]   -> PC1            corrección    -0.000 s (propia)
+
+[PC1 | reloj 22:47:55.853] ================ RONDA 10 ================
+[PC1 | reloj 22:47:55.853] PC2            hora 22:47:55.858  RTT   0.52 ms  diferencia    +0.005 s
+[PC1 | reloj 22:47:55.854] PC3            hora 22:47:55.848  RTT   0.48 ms  diferencia    -0.005 s
+[PC1 | reloj 22:47:55.854] PC1            hora 22:47:55.854  (propio)     diferencia    +0.000 s
+[PC1 | reloj 22:47:55.854] promedio de 3 relojes: -0.000 s respecto del coordinador
+[PC1 | reloj 22:47:55.854]   -> PC2            corrección    -0.005 s
+[PC1 | reloj 22:47:55.855]   -> PC3            corrección    +0.005 s
+[PC1 | reloj 22:47:55.855]   -> PC1            corrección    -0.000 s (propia)
+
+[PC1 | reloj 22:47:58.856] ================ ESTADO FINAL ================
+[PC1 | reloj 22:47:58.856] PC1            22:47:58.856
+[PC1 | reloj 22:47:58.857] PC2            22:47:58.861
+[PC1 | reloj 22:47:58.857] PC3            22:47:58.851
+[PC1 | reloj 22:47:58.857] diferencia máxima entre relojes (sincronización): 10.4 ms
+[PC1 | reloj 22:47:58.857] diferencia máxima entre relojes (lo que muestran): 10.4 ms
+[PC1 | reloj 22:47:58.857] mediciones guardadas en pruebas/escenario1_normal.csv
+
+--- log de pc2 ---
+[PC2 | reloj 22:47:39.793] esclavo escuchando en el puerto 9000 (desfase inicial +12.500 s, deriva +2000 ppm, ajuste gradual)
+[PC2 | reloj 22:47:39.922] coordinador conectado desde 172.20.0.4
+[PC2 | reloj 22:47:39.923] el coordinador pide la hora -> respondo 22:47:39.923
+[PC2 | reloj 22:47:39.924] corrección -11.100 s: atrasar -> NO salto hacia atrás, freno el reloj hasta absorberlo (pendiente -11.100 s)
+[PC2 | reloj 22:47:41.428] el coordinador pide la hora -> respondo 22:47:31.832 (muestra 22:47:41.428, falta atrasar 9.596 s)
+[PC2 | reloj 22:47:41.429] corrección -0.005 s: atrasar -> NO salto hacia atrás, freno el reloj hasta absorberlo (pendiente -9.601 s)
+[PC2 | reloj 22:47:42.933] el coordinador pide la hora -> respondo 22:47:34.837 (muestra 22:47:42.933, falta atrasar 8.096 s)
+[PC2 | reloj 22:47:42.934] corrección -0.005 s: atrasar -> NO salto hacia atrás, freno el reloj hasta absorberlo (pendiente -8.101 s)
+[PC2 | reloj 22:47:44.438] el coordinador pide la hora -> respondo 22:47:37.840 (muestra 22:47:44.437, falta atrasar 6.597 s)
+[PC2 | reloj 22:47:44.438] corrección -0.005 s: atrasar -> NO salto hacia atrás, freno el reloj hasta absorberlo (pendiente -6.602 s)
+[PC2 | reloj 22:47:45.942] el coordinador pide la hora -> respondo 22:47:40.844 (muestra 22:47:45.942, falta atrasar 5.098 s)
+[PC2 | reloj 22:47:45.942] corrección -0.005 s: atrasar -> NO salto hacia atrás, freno el reloj hasta absorberlo (pendiente -5.103 s)
+[PC2 | reloj 22:47:47.446] el coordinador pide la hora -> respondo 22:47:43.846 (muestra 22:47:47.446, falta atrasar 3.599 s)
+[PC2 | reloj 22:47:47.446] corrección -0.005 s: atrasar -> NO salto hacia atrás, freno el reloj hasta absorberlo (pendiente -3.604 s)
+[PC2 | reloj 22:47:48.950] el coordinador pide la hora -> respondo 22:47:46.849 (muestra 22:47:48.950, falta atrasar 2.101 s)
+[PC2 | reloj 22:47:48.950] corrección -0.005 s: atrasar -> NO salto hacia atrás, freno el reloj hasta absorberlo (pendiente -2.105 s)
+[PC2 | reloj 22:47:50.454] el coordinador pide la hora -> respondo 22:47:49.852 (muestra 22:47:50.454, falta atrasar 0.602 s)
+[PC2 | reloj 22:47:50.454] corrección -0.005 s: atrasar -> NO salto hacia atrás, freno el reloj hasta absorberlo (pendiente -0.606 s)
+[PC2 | reloj 22:47:52.855] el coordinador pide la hora -> respondo 22:47:52.855
+[PC2 | reloj 22:47:52.856] corrección -0.005 s: atrasar -> NO salto hacia atrás, freno el reloj hasta absorberlo (pendiente -0.005 s)
+[PC2 | reloj 22:47:55.858] el coordinador pide la hora -> respondo 22:47:55.858
+[PC2 | reloj 22:47:55.859] corrección -0.005 s: atrasar -> NO salto hacia atrás, freno el reloj hasta absorberlo (pendiente -0.005 s)
+[PC2 | reloj 22:47:58.861] el coordinador pide la hora -> respondo 22:47:58.861
+[PC2 | reloj 22:47:58.863] el coordinador se desconectó
+
+--- log de pc3 ---
+[PC3 | reloj 22:47:18.862] esclavo escuchando en el puerto 9000 (desfase inicial -8.300 s, deriva -1500 ppm, ajuste gradual)
+[PC3 | reloj 22:47:19.122] coordinador conectado desde 172.20.0.4
+[PC3 | reloj 22:47:19.123] el coordinador pide la hora -> respondo 22:47:19.123
+[PC3 | reloj 22:47:28.824] corrección +9.700 s: 22:47:19.124 -> 22:47:28.824
+[PC3 | reloj 22:47:31.822] el coordinador pide la hora -> respondo 22:47:31.822
+[PC3 | reloj 22:47:31.829] corrección +0.005 s: 22:47:31.824 -> 22:47:31.829
+[PC3 | reloj 22:47:34.827] el coordinador pide la hora -> respondo 22:47:34.827
+[PC3 | reloj 22:47:34.833] corrección +0.005 s: 22:47:34.828 -> 22:47:34.833
+[PC3 | reloj 22:47:37.831] el coordinador pide la hora -> respondo 22:47:37.831
+[PC3 | reloj 22:47:37.837] corrección +0.005 s: 22:47:37.832 -> 22:47:37.837
+[PC3 | reloj 22:47:40.834] el coordinador pide la hora -> respondo 22:47:40.834
+[PC3 | reloj 22:47:40.840] corrección +0.005 s: 22:47:40.834 -> 22:47:40.840
+[PC3 | reloj 22:47:43.836] el coordinador pide la hora -> respondo 22:47:43.836
+[PC3 | reloj 22:47:43.842] corrección +0.005 s: 22:47:43.837 -> 22:47:43.842
+[PC3 | reloj 22:47:46.839] el coordinador pide la hora -> respondo 22:47:46.839
+[PC3 | reloj 22:47:46.845] corrección +0.005 s: 22:47:46.840 -> 22:47:46.845
+[PC3 | reloj 22:47:49.842] el coordinador pide la hora -> respondo 22:47:49.842
+[PC3 | reloj 22:47:49.848] corrección +0.005 s: 22:47:49.843 -> 22:47:49.848
+[PC3 | reloj 22:47:52.845] el coordinador pide la hora -> respondo 22:47:52.845
+[PC3 | reloj 22:47:52.852] corrección +0.005 s: 22:47:52.846 -> 22:47:52.852
+[PC3 | reloj 22:47:55.848] el coordinador pide la hora -> respondo 22:47:55.848
+[PC3 | reloj 22:47:55.854] corrección +0.005 s: 22:47:55.849 -> 22:47:55.854
+[PC3 | reloj 22:47:58.851] el coordinador pide la hora -> respondo 22:47:58.851
+[PC3 | reloj 22:47:58.855] el coordinador se desconectó
